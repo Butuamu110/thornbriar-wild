@@ -1,21 +1,35 @@
-# thornbriar-wild
+[![MakeFun Bounty](https://make.fun/badge/best-survival-game-20261130-2200)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![Rank](https://make.fun/badge/rank/Butuamu110/thornbriar-wild)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![Reward](https://make.fun/badge/reward/Butuamu110/thornbriar-wild)](https://make.fun/bounty/best-survival-game-20261130-2200)
 
-[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
-[![rank](https://make.fun/badge/best-survival-game-20261130-2200/Butuamu110/thornbriar-wild/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
-[![reward](https://make.fun/badge/best-survival-game-20261130-2200/Butuamu110/thornbriar-wild/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+# CORALSHORE — Tide Survival
 
-THORNBRIAR WILD is a top-down survival game set in a ruined thorn forest. You are Ranja, the thorn-warden: gather thorn-vine and glowfruit by day, craft thorn-walls, herbal poultices and spore-traps, and hold the line when the spore-beasts hunt at night. Daylight filters through the canopy as god-rays; at night the mushrooms glow violet and spores drift through the dark. Every glowfruit is a choice — eat it to survive, or spend it as trap bait.
+A hand-drawn canvas 2D top-down survival game on a rocky coral shore: low coral
+cliffs, glittering tide pools, and a shipwreck at the far end of the beach.
+Blinding bright days, deep-blue nights with white foaming surf.
 
-Survive 7 days across a fixed-seed forest of 96 trees and 7 stone ruins. WASD moves, E gathers, SPACE swings the thorn-club, 1/2/3 craft, F eats a glowfruit, C opens the crafting bench. Three camera views are built in: top-down (`?view=top`), side-view canopy (`?view=side`), and a software 3D projector (`?view=3d-fog` or `?view=3d-ruins`).
+**Survive 5 tide days.** Gather drift kelp, coral shells, tidepool fish,
+coconuts and driftwood. Craft through the chain: Fish Trap (kelp + shell) →
+Sun Shade Sail → Shell Hut (shell + driftwood) → Coral Rain Barrel.
+
+Every coconut is a sacrifice choice: eat the flesh now for hunger, or store
+its water in the barrel against the midday heat. Active threats share the
+screen with you — reef sharks circle the fishing shallows (bolder at night),
+storm surges periodically sweep the beach, and the midday sun drains you
+through the heat meter. Day and night change the game: noon heat and easy
+tidepool fish by day; bold sharks, higher surges and fresh shells on the
+reef by night.
+
+Original WebAudio synth soundscape (filtered-noise surf, shell clicks, gull
+cries) — no external assets, no network, deterministic seeded world with a
+fixed 60 Hz timestep.
 
 ## Run it
 
-```sh
-python3 -m http.server --directory game 8000
-```
+Open `game/index.html` in a desktop browser, or serve the `game/` folder
+statically. Move with WASD / arrow keys, **E** gather, **C** craft menu,
+**F** eat a coconut, **G** store coconut water, **Q** drink.
 
-Then open http://localhost:8000 in a browser. No network, no build step, no install.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
+Hand-in: `node main.ts` copies `game/` + `screenshots/` into
+`MAKEFUN_OUTPUT_DIR` (default `/output`) and writes `dossier.json` via the
+vendored `vendor/makefun-game.ts` library.
